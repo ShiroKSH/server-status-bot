@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.envrc
+.idea/
+.vscode/
+node_modules/
+*.egg-info/
+build/
+dist/
+
+# Local artifacts
+status.png
+server_status.db
+
+# OS
+.DS_Store
+Thumbs.db

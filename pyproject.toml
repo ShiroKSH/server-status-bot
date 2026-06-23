@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server-status-bot"
+version = "0.1.0"
+description = "Discord status bot for a Garry's Mod server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.9,<4",
+    "matplotlib>=3.8,<4",
+    "py-cord>=2.6,<3",
+    "python-a2s>=1.4,<2",
+    "tzdata>=2024.1; platform_system == 'Windows'",
+]
+
+[project.scripts]
+server-status-bot = "server_status_bot.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

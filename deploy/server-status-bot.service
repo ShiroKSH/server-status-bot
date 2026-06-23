@@ -1,0 +1,14 @@
+[Unit]
+Description=Server Status Bot
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/server-status-bot
+EnvironmentFile=%h/server-status-bot/.env
+ExecStart=%h/server-status-bot/.venv/bin/server-status-bot
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

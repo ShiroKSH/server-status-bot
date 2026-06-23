@@ -1,0 +1,15 @@
+{
+  "name": "server-status-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "pm2:start": "npx --yes pm2@7.0.1 start ecosystem.config.cjs",
+    "pm2:restart": "npx --yes pm2@7.0.1 restart server-status-bot",
+    "pm2:stop": "npx --yes pm2@7.0.1 stop server-status-bot",
+    "pm2:logs": "npx --yes pm2@7.0.1 logs server-status-bot",
+    "pm2:save": "npx --yes pm2@7.0.1 save"
+  }
+}
+
